@@ -27,7 +27,7 @@ jobs:
           cache: true
 
       - name: Generate Android project files
-        run: flutter create --platforms=android .
+        run: flutter create --project-name grades_mobile --platforms=android .
 
       - name: Install dependencies
         run: flutter pub get
